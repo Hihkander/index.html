@@ -11,17 +11,26 @@
 <style>
 /* Стили пиши здесь :) */
 h1{
-    margin-left: 20 px;
-
+    padding-left: 20 px;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 img{
     width: 25vw;
     height: 25vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 </style>
 <body>
 <h1>Мир пончиков</h1>
 <img src = "/uploads/2023/02/donut.png">
+
+</body>
+</html>
 <p1> Мир пончиков</p1>
 </body>
 </html>
