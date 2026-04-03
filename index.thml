@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+    <meta charset='UTF-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Мир пончиков</title>
+    
+    
+</head>
+<style>
+/* Стили пиши здесь :) */
+h1{
+    margin-left: 20 px;
+
+}
+img{
+    width: 25vw;
+    height: 25vw;
+}
+</style>
+<body>
+<h1>Мир пончиков</h1>
+<img src = "/uploads/2023/02/donut.png">
+<p1> Мир пончиков</p1>
+</body>
+</html>
